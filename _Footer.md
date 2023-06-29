@@ -1,1 +1,1 @@
-This project is maintained by Upendo Ventures, LLC for the benefit of everyone at DNN CMS Community & Ecosystem.
+This project is owned and maintained by [Upendo Ventures, LLC](https://www.upendoventures.com/) for the benefit of everyone in the [DNN CMS Community & Ecosystem.](https://dnncommunity.org/)
