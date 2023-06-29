@@ -1,0 +1,1 @@
+This project is maintained by Upendo Ventures, LLC for the benefit of everyone at DNN CMS Community & Ecosystem.
